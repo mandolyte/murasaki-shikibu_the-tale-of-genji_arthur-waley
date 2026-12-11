@@ -29,3 +29,7 @@ figure.full-page{
 	break-after: page;
 	break-before: page;
 }
+
+abbr[epub|type~="se:era"]{
+	font-variant: all-small-caps;
+}
