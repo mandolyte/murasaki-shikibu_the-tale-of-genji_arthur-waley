@@ -5,4 +5,9 @@
 			<reason>Normally punctuation is required before closing quotes. But these are li elements and no punctuation is used at the paragraph closing.</reason>
 		</ignore>
 	</file>
+	<file path="chapter-25.xhtml">
+		<ignore code="t-003">
+			<reason>Dialog continues to next paragraph, but not to the end of it. Instead, another speaker's dialog begins and ends. I closed the first paragraph with a quote, then added a quote to the beginning of the second. This did not prevent this message, so using this ignore to suppress it.</reason>
+		</ignore>
+	</file>
 </se-lint-ignore>
